@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "omg-data-registry/v1",
+  "updatedAt": "2026-05-25T00:00:00Z",
+  "routeMode": "query",
+  "sources": [
+    {
+      "id": "lantern-archive",
+      "type": "book-series",
+      "label": "The Lantern Archive",
+      "description": "Original multi-book fiction series proof for the OMG book engine.",
+      "enabled": true,
+      "order": 5,
+      "latestUrl": "https://cdn.jsdelivr.net/gh/StevenBuglione/omg-data-lantern-archive@main/latest.json"
+    },
+    {
+      "id": "devops",
+      "type": "wiki",
+      "label": "DevOps",
+      "description": "Legacy wiki source: cloud, Kubernetes, CI/CD, automation, infrastructure.",
+      "enabled": true,
+      "order": 10,
+      "latestUrl": "https://cdn.jsdelivr.net/gh/StevenBuglione/wiki-data-devops@published/latest.json"
+    },
+    {
+      "id": "homelab",
+      "type": "wiki",
+      "label": "Homelab",
+      "description": "Legacy wiki source: self-hosting, networking, storage, disaster recovery.",
+      "enabled": true,
+      "order": 20,
+      "latestUrl": "https://cdn.jsdelivr.net/gh/StevenBuglione/wiki-data-homelab@published/latest.json"
+    },
+    {
+      "id": "projects",
+      "type": "wiki",
+      "label": "Projects",
+      "description": "Legacy wiki source: project notes, application architecture, roadmaps, and retrospectives.",
+      "enabled": true,
+      "order": 30,
+      "latestUrl": "https://cdn.jsdelivr.net/gh/StevenBuglione/wiki-data-projects@published/latest.json"
+    }
+  ]
+}
